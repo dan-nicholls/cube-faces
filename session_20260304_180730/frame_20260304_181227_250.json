@@ -28,24 +28,15 @@
       "y": 432
     }
   ],
-  "face_colors": {
-    "grid_size": 3,
-    "colors": [
-      [
-        "white",
-        "green",
-        "red"
-      ],
-      [
-        "white",
-        "yellow",
-        "yellow"
-      ],
-      [
-        "blue",
-        "yellow",
-        "orange"
-      ]
-    ]
-  }
+  "face_colors": [
+    "white",
+    "green",
+    "red",
+    "white",
+    "yellow",
+    "yellow",
+    "blue",
+    "yellow",
+    "orange"
+  ]
 }
