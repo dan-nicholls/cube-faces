@@ -1,0 +1,84 @@
+{
+  "timestamp": "2026-03-04T20:11:46.112687",
+  "source": {
+    "type": "camera",
+    "id": 4
+  },
+  "frame_size": [
+    800,
+    600
+  ],
+  "fps_estimate": 15.00702554356915,
+  "notes": "",
+  "cuboid_points": [
+    {
+      "x": 263,
+      "y": 147
+    },
+    {
+      "x": 549,
+      "y": 143
+    },
+    {
+      "x": 556,
+      "y": 432
+    },
+    {
+      "x": 264,
+      "y": 435
+    }
+  ],
+  "face_colors": {
+    "grid_size": 3,
+    "colors": [
+      [
+        "yellow",
+        "yellow",
+        "red"
+      ],
+      [
+        "blue",
+        "yellow",
+        "green"
+      ],
+      [
+        "yellow",
+        "red",
+        "red"
+      ]
+    ],
+    "palette": {
+      "white": [
+        255,
+        255,
+        255
+      ],
+      "yellow": [
+        255,
+        213,
+        0
+      ],
+      "red": [
+        180,
+        0,
+        0
+      ],
+      "orange": [
+        255,
+        90,
+        0
+      ],
+      "blue": [
+        0,
+        70,
+        173
+      ],
+      "green": [
+        0,
+        155,
+        72
+      ]
+    },
+    "source": "manual"
+  }
+}
