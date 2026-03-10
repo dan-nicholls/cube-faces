@@ -27,5 +27,16 @@
       "x": 228,
       "y": 425
     }
+  ],
+  "face_colors": [
+    "green",
+    "orange",
+    "yellow",
+    "red",
+    "yellow",
+    "red",
+    "green",
+    "orange",
+    "white"
   ]
 }
